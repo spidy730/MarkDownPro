@@ -10,16 +10,35 @@ interface CustomCSSPanelProps {
 }
 
 const defaultCSS = `/* Custom styles for markdown preview */
-#markdown-preview {
-  /* font-family: Georgia, serif; */
-}
+/* Change heading colors, fonts, spacing, and more! */
 
 #markdown-preview h1 {
-  /* color: #2563eb; */
+  color: #2563eb;
+  /* Try: #dc2626 for red, #059669 for green */
+}
+
+#markdown-preview h2 {
+  color: #7c3aed;
+  /* border-bottom: 2px solid #e5e7eb; */
+}
+
+#markdown-preview h3 {
+  color: #0891b2;
 }
 
 #markdown-preview p {
-  /* line-height: 1.8; */
+  line-height: 1.8;
+  /* font-size: 1.1rem; */
+}
+
+#markdown-preview code {
+  /* background-color: #fef3c7; */
+  /* color: #92400e; */
+}
+
+#markdown-preview blockquote {
+  /* border-left-color: #f59e0b; */
+  /* font-style: italic; */
 }`;
 
 export default function CustomCSSPanel({
